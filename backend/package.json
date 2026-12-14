@@ -9,7 +9,9 @@
     "start": "node dist/server.js",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
-    "prisma:studio": "prisma studio"
+    "prisma:studio": "prisma studio",
+    "seed:senders": "ts-node --transpile-only src/scripts/seedSenders.ts",
+    "test:mail": "ts-node --transpile-only src/scripts/testMail.ts"
   },
   "dependencies": {
     "@prisma/client": "^6.19.3",
@@ -17,6 +19,7 @@
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "helmet": "^9.0.0",
+    "nodemailer": "^10.6.7",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
     "zod": "^4.6.7"
@@ -25,7 +28,9 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
     "prisma": "^6.19.3",
+    "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.3"
   }
